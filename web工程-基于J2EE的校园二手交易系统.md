@@ -1,3 +1,3 @@
 # 目录
-## [task2](https://github.com/Our-web-project/web-project-system/wiki/task2%23%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E%E4%B9%A6)
-## [task6](https://github.com/Our-web-project/web-project-system/wiki/task6-web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1)
+## [task2#需求说明书](https://github.com/Our-web-project/web-project-system/wiki/task2%23%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E%E4%B9%A6)
+## [task6#Web应用设计](https://github.com/Our-web-project/web-project-system/wiki/task6-web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1)
