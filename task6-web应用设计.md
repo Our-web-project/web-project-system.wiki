@@ -1,3 +1,4 @@
+[task6](https://github.com/Our-web-project/web-project-system/wiki/task6-web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1)
 # 1 交互设计
 ## 1.1 用户交互
 在用户交互设计方面，为了达到更友好更快捷的目的，我们要以人性化的设计为核心，考虑用户和提供商的使用体验，来创造简单友好的交互设计，达到页面功能和web应用数据密集度的平衡。
