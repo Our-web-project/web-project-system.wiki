@@ -23,3 +23,11 @@
 ![image](https://github.com/Our-web-project/web-project-system/blob/master/%E5%BB%BA%E6%A8%A1%E5%86%85%E5%AE%B9/%E5%86%85%E5%AE%B9%E5%8A%A8%E6%80%81%E5%BB%BA%E6%A8%A1.png)
 # 3.超文本建模
 ## 动态建模
+![](https://github.com/Our-web-project/web-project-system/blob/master/%E5%BB%BA%E6%A8%A1%E5%86%85%E5%AE%B9/%E8%B6%85%E6%96%87%E6%9C%AC%E5%8A%A8%E6%80%81.png)
+## 静态建模
+![](https://github.com/Our-web-project/web-project-system/blob/master/%E5%BB%BA%E6%A8%A1%E5%86%85%E5%AE%B9/%E8%B6%85%E6%96%87%E6%9C%AC%E9%9D%99%E6%80%81.png)
+# 4.适应性建模
+## 动态建模
+![](https://github.com/Our-web-project/web-project-system/blob/master/%E5%BB%BA%E6%A8%A1%E5%86%85%E5%AE%B9/%E9%80%82%E5%BA%94%E6%80%A7%E5%8A%A8%E6%80%81%E5%BB%BA%E6%A8%A1.png)
+## 静态建模
+![](https://github.com/Our-web-project/web-project-system/blob/master/%E5%BB%BA%E6%A8%A1%E5%86%85%E5%AE%B9/%E9%80%82%E5%BA%94%E6%80%A7%E9%9D%99%E6%80%81%E5%BB%BA%E6%A8%A1.png)
