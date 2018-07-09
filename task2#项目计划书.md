@@ -54,7 +54,7 @@ control flow graph－－控制流图
       (4)缺乏对软件开发策略各标准的遵循，经验不足；
       (5)技术的不确定性；
 # 3 实施计划
-![](https://github.com/Our-web-project/web-project-system/blob/master/QQ%E6%88%AA%E5%9B%BE20180709221043.png)
+  ![](https://github.com/Our-web-project/web-project-system/blob/master/1.png)
 # 4 支持条件
 硬件支持：win10 64位操作系统的电脑，安装有Ecplise、MySQL、Tomcat
 # 5 测试目标
