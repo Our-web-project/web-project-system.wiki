@@ -37,8 +37,11 @@ conversion testing－－转换测试
 # 2 项目概述
 ## 2.1工作内容
 1．需求分析
+
 2．概要设计
+
 3. 详细设计
+
 4. 编码
 5. 测试
 6. 交付最终产品
@@ -57,7 +60,7 @@ conversion testing－－转换测试
       (4)缺乏对软件开发策略各标准的遵循，经验不足；
       (5)技术的不确定性；
 # 3 实施计划
-  ![](https://github.com/Our-web-project/web-project-system/blob/master/1.png)
+  ![](https://github.com/Our-web-project/web-project-system/blob/master/task2/1.png)
 # 4 支持条件
 硬件支持：win10 64位操作系统的电脑，安装有Ecplise、MySQL、Tomcat
 # 5 测试目标
