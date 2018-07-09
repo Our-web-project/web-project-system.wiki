@@ -21,3 +21,5 @@
 ## 动态建模
 内容建模的动态模型是将静态内容模型中有关类的状态转换进行建模，用状态图表示
 ![image](https://github.com/Our-web-project/web-project-system/blob/master/%E5%BB%BA%E6%A8%A1%E5%86%85%E5%AE%B9/%E5%86%85%E5%AE%B9%E5%8A%A8%E6%80%81%E5%BB%BA%E6%A8%A1.png)
+# 3.超文本建模
+## 动态建模
